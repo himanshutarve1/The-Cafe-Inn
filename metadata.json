@@ -1,0 +1,5 @@
+{
+  "name": "Cafe RMS Pro",
+  "description": "A comprehensive Restaurant Management System for cafes, featuring table and order management, inventory control, CRM, and AI-driven insights powered by the Gemini API for generating specials and optimizing operations.",
+  "requestFramePermissions": []
+}
